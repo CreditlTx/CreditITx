@@ -1,4 +1,4 @@
-# Hi, I'm Jayavardhan Chauhan👋
+# Hi, I'm Jayvardhan Chauhan👋
 
 🎓 B.Tech CSE Student
 💻 DSA | C++ | Python | Data Science
