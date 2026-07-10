@@ -3,7 +3,7 @@
 🎓 B.Tech CSE Student
 💻 DSA | C++ | Python | Data Science
 🌱 Currently learning:
-- Dynamic Programming
+- Data Structures & Algorithms
 - Machine Learning
 
 ## 🚀 Tech Stack
@@ -11,4 +11,4 @@ C++ | Python | Git | GitHub | VS Code
 
 ## 📫 Connect
 LinkedIn: (later)
-Email: ( cjay46541@gmail.com )
+Email: (  )
